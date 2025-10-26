@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire 4</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.css">
+<!--    <link rel="stylesheet" href="./assets/css/materialize.css">-->
+    <link rel="stylesheet" href="./assets/css/swiper-bundle.css">
+    <link rel="stylesheet" href="./assets/css/index.css">
+    <link rel="stylesheet" href="../utilite/FontAwesome/css/all.css">
+</head>
+<body class="bg-secondary">
+    <div class="container mx-2 my-container bg-dark">
+        <div class="row px-4">
+            <div class="form-message rounded-4 bg-warning col-md-5 col-lg-6 col d-lg-flex d-none flex-column position-relative">
+                <div class="header-form-message d-flex p-1 w-100 justify-content-between ">
+                    <div class="brand-logo fw-bold">
+                        <span class="text-secondary fs-2 fas fa-bowl-food"></span>
+                        <span class="text-secondary fs-3"> Food </span>
+                        <span class="text-dark fs-3"> Blog</span>
+                    </div>
+<!--                    <button class="btn btn-primary" id="login-bt"> login </button>-->
+<!--                    <button class="btn btn-primary" id="register-bt"> register </button>-->
+
+                    <button class="btn btn-secondary bg-opacity-50 text-white rounded-5"> Bact to website <span class="fas fa-arrow-circle-right"></span></button>
+                </div>
+
+                <div class="flex-grow-1">
+                    <div class="swiper" id="mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="./assets/images/image18.png" alt="carousel-image">
+                            </div>
+
+                            <div class="swiper-slide">
+                                <img src="./assets/images/image19.png" alt="carousel-image">
+                            </div>
+
+                            <div class="swiper-slide">
+                                <img src="./assets/images/image17.png" alt="carousel-image">
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-container col col-sm-12 col-md-12 col-lg-6">
+                <!-- Formulaire d'enregistrement -->
+                <div id="register-form" class="h-100 w-100 form">
+                    <h1 class="text-center fs-1 fw-bold text-white"> Create an account </h1>
+                    <p class="text-secondary"> I already have an Account <a href="#" id="login-bt" class="text-decoration-none fw-bold text-warning"> Login </a></p>
+
+                    <form method="post" action="#">
+                        <input class="form-control bg-secondary" type="text" name="name" placeholder="Name" required><br>
+                        <input class="form-control bg-secondary" type="email" name="email" placeholder="Email" required><br>
+                        <div class="input-group">
+                            <input class="form-control bg-secondary" type="password" name="password" placeholder="Password" required><br>
+                            <button type="button" class="fas fa-eye btn bg-secondary"></button>
+                        </div><br>
+
+                        <button class="btn fw-bold btn-warning btn-block w-100" type="submit">Register</button>
+                    </form>
+                    <br>
+
+                    <div class="another-link">
+                        <p> or register with </p>
+                        <div class="line"></div>
+                    </div><br>
+
+                    <div class="social-link d-flex justify-content-between align-items-center">
+                        <div> <a href="#" class="btn btn-secondary bg-transparent"> <span class="fab fa-google"></span> Google </a> <</div>
+                        <div> <a href="#" class="btn btn-secondary bg-transparent"> <span class="fab fa-github"></span> Github </a> <</div>
+                        <div> <a href="#" class="btn btn-secondary bg-transparent"> <span class="fab fa-facebook"></span> Facebook </a> <</div>
+                    </div>
+
+                </div>
+
+                <!-- Formulaire de connexion -->
+
+                <div id="login-form" class="active form h-100 w-100">
+                    <h1 class="text-center fs-1 fw-bold text-white"> Login </h1>
+                    <p class="text-secondary"> I don't have an Account <a href="#" id="register-bt" class="text-decoration-none fw-bold text-warning"> Register </a></p>
+
+                    <form method="post" action="#">
+                        <input class="form-control bg-secondary" type="email" name="email" placeholder="Email" required><br>
+                        <div class="input-group">
+                            <input class="form-control bg-secondary" type="password" name="password" placeholder="Password" required><br>
+                            <button type="button" class="fas fa-eye btn bg-secondary"></button>
+                        </div><br>
+
+                        <button class="btn fw-bold btn-warning btn-block w-100" type="submit">Register</button>
+                    </form>
+                    <br>
+
+                    <div class="another-link">
+                        <p> or register with </p>
+                        <div class="line"></div>
+                    </div><br>
+
+                    <div class="social-link d-flex justify-content-between align-items-center">
+                        <div> <a href="#" class="btn btn-secondary bg-transparent"> <span class="fab fa-google"></span> Google </a> <</div>
+                        <div> <a href="#" class="btn btn-secondary bg-transparent"> <span class="fab fa-github"></span> Github </a> <</div>
+                        <div> <a href="#" class="btn btn-secondary bg-transparent"> <span class="fab fa-facebook"></span> Facebook </a> <</div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./assets/js/swiper-bundle.js"></script>
+<!--    <script src="./assets/js/jquery-3.7.1.min.js"></script>-->
+<!--    <script src="./assets/js/materialize.js"></script>-->
+    <script src="./assets/js/gsapAll.js"></script>
+    <script src="./assets/js/index.js"></script>
+</body>
+</html>
